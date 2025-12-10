@@ -1,0 +1,190 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bionote-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full screen */
+  background-color: #cce0ff; /* slightly lighter blue background */
+}
+
+.bionote-container {
+  display: flex;
+  background-color: #e6f0ff; /* main light blue container */
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 90%;
+  min-height: 400px;
+  gap: 2rem;
+  align-items: flex-start; /* top alignment */
+}
+
+/* Profile Picture */
+.profile-pic {
+  width: 215px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #99c2ff;
+  object-fit: cover;
+  margin-top: 10rem; /* lowered a bit */
+}
+
+/* Content next to picture */
+.bionote-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Name */
+.name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0d2b66;
+  margin: 0 0 0.5rem 0;
+}
+
+/* Bio */
+.bio {
+  margin-bottom: 1rem;
+  color: #1a3b6c;
+  line-height: 1.4;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 1rem;
+}
+
+/* Section title */
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #0d2b66;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill {
+  background-color: #99c2ff;
+  color: #0d2b66;
+  padding: 0.4rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+}
+
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: flex-start;
+}
+
+.project-card {
+  background-color: #99c2ff; /* bluish card */
+  color: #0d2b66;
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  cursor: default;
+}
+
+.project-card:hover {
+  transform: translateY(-2px); /* subtle lift on hover */
+}
+
+.car-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #e6f0ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.car-header {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0d2b66;
+  margin-bottom: 2rem;
+}
+
+.auth-container {
+  background-color: #cce0ff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.toggle-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+}
+
+.toggle-buttons button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #99c2ff;
+  color: #0d2b66;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.toggle-buttons button.active {
+  background-color: #0d2b66;
+  color: #ffffff;
+}
+
+.toggle-buttons button:hover:not(.active) {
+  background-color: #7fb0ff;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form input {
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #99c2ff;
+  font-size: 0.95rem;
+}
+
+.auth-form button {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #0d2b66;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.auth-form button:hover {
+  background-color: #0a1f4b;
+}
+  
